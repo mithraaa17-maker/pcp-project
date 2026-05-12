@@ -21,6 +21,7 @@ build/
 
 # MongoDB local data
 backend/data/
+frontend/mongodb*
 
 # Operating system files
 .DS_Store
